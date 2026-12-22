@@ -81,3 +81,11 @@ em{font-style:italic;color:var(--bronze)}
 .pj-nav a:last-child{text-align:right}
 .foot{margin-top:clamp(64px,9vw,136px);border-top:1px solid var(--line);padding-block:32px 48px;display:flex;flex-wrap:wrap;gap:20px 32px;justify-content:space-between;align-items:center;font-size:11.5px;letter-spacing:.08em;color:var(--mute)}
 .foot .logo img{height:16px}.foot a.ul{color:var(--ink2)}
+/* tekstkoppen binnen lopende tekst, 3-koloms stappen, call-to-action */
+.body h3{font-family:var(--body);font-weight:500;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--bronze);margin:14px 0 -8px}
+.body h3:first-child{margin-top:0}
+.steps.s3{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:clamp(28px,4vw,56px)}
+@media(max-width:860px){.steps.s3{grid-template-columns:1fr 1fr}}@media(max-width:520px){.steps.s3{grid-template-columns:1fr}}
+.cta{margin-top:clamp(48px,7vw,104px);padding-top:28px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+.cta p{font-family:var(--display);font-size:clamp(24px,2.6vw,34px);font-weight:300;line-height:1.15;max-width:28ch}
+.cta .more{margin-top:0}
