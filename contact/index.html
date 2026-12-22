@@ -15,7 +15,7 @@
 <body>
 <header class="nav"><div class="wrap">
   <a class="logo" href="/" aria-label="Laan Studio"><img class="nv" src="/img/logo.png" alt="Laan Studio"><img class="lt" src="/img/logo-light.png" alt="" aria-hidden="true"></a>
-  <nav class="menu"><a href="/projecten/">Projecten</a><a href="/studio/">Studio</a><a href="/contact/" class=on>Contact</a></nav>
+  <nav class="menu"><a href="/projecten/#interieur">Interieur</a><a href="/studio/">Studio</a><a href="/contact/" class=on>Contact</a></nav>
 </div></header>
 <main>
 
@@ -33,7 +33,7 @@
 </main>
 <footer class="wrap foot">
   <a class="logo" href="/" aria-label="Laan Studio"><img class="nv" src="/img/logo.png" alt="Laan Studio"><img class="lt" src="/img/logo-light.png" alt="" aria-hidden="true"></a>
-  <span>© Laan Studio · onderdeel van Laan Building Solutions B.V. · KvK 74658964</span>
+  <span>© Laan Studio · interieurtak van mijn-vergunning.nl · onderdeel van Laan Building Solutions B.V. · KvK 74658964</span>
   <span><a class="ul" href="https://www.mijn-vergunning.nl">mijn-vergunning.nl</a></span>
 </footer>
 <script>
@@ -41,6 +41,7 @@ document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(d).catch(function(){})}})});
 document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.filters button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f=b.dataset.f;
 document.querySelectorAll('[data-cat]').forEach(function(c){c.style.display=(f==='alle'||c.dataset.cat===f)?'':'none'})})});
+var h=location.hash.slice(1);if(h){var t=document.querySelector('.filters button[data-f="'+h.charAt(0).toUpperCase()+h.slice(1)+'"]');if(t)t.click()}
 </script>
 </body>
 </html>
