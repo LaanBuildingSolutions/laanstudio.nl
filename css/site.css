@@ -89,3 +89,9 @@ em{font-style:italic;color:var(--bronze)}
 .cta{margin-top:clamp(48px,7vw,104px);padding-top:28px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
 .cta p{font-family:var(--display);font-size:clamp(24px,2.6vw,34px);font-weight:300;line-height:1.15;max-width:28ch}
 .cta .more{margin-top:0}
+
+.gtitle{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--bronze,#A08963);font-weight:600;margin:clamp(48px,7vw,96px) 0 -8px}
+.gal.top{align-items:start}
+.gal figure.c{background:none}
+.gal figcaption{font-size:13px;line-height:1.5;color:#6b6f7b;padding:10px 2px 0}
+.gal .plan img{background:#fff}
