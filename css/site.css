@@ -95,3 +95,5 @@ em{font-style:italic;color:var(--bronze)}
 .gal figure.c{background:none}
 .gal figcaption{font-size:13px;line-height:1.5;color:#6b6f7b;padding:10px 2px 0}
 .gal .plan img{background:#fff}
+.st{margin-top:clamp(48px,7vw,96px)}.st .body{max-width:660px;margin:0 0 28px}.st .body h3:first-child{margin-top:0}
+.st .gal{margin-top:0}.gal.one{grid-template-columns:1fr}
